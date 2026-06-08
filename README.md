@@ -5,7 +5,7 @@ Projeto full stack composto por uma API RESTful em Laravel e um frontend em Reac
 ## Estrutura do Projeto
 
 ```text
-API_REST/
+User_Flow_API/
 ├── API_REST_backend/     # API REST em Laravel/PHP e banco de dados
 │   ├── app/              # Controllers, requests, resources e models
 │   ├── database/         # Migrations, factories, seeders e arquivo SQLite
